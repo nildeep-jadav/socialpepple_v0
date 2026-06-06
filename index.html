@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SocialPepple | Creative Digital Marketing Agency & Design Studio</title>
+    <meta name="description"
+        content="SocialPepple is a premium creative studio and digital marketing agency. We specialize in social media management, content creation, brand design, and high-converting digital growth.">
+    <meta name="keywords"
+        content="digital marketing agency, social media management, content creation, branding, Meta ads, SEO, creative portfolio, SocialPepple">
+    <meta name="author" content="SocialPepple">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://socialpepple.com/">
+    <meta property="og:title" content="SocialPepple | Creative Digital Marketing Agency & Design Studio">
+    <meta property="og:description"
+        content="We build brands people notice. Content creation, social media, & digital growth for modern businesses.">
+    <meta property="og:image" content="assets/uruk.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="SocialPepple | Creative Digital Marketing Agency">
+    <meta property="twitter:description"
+        content="We build brands people notice. Content creation, social media, & digital growth.">
+    <meta property="twitter:image" content="assets/uruk.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Subtle Grain Overlay -->
+    <div class="grain-overlay"></div>
+
+    <!-- Navigation Header -->
+    <header class="main-header" id="main-header">
+        <div class="container header-container">
+            <a href="index.html" class="logo" id="header-logo">
+                SocialPepple<span class="dot">.</span>
+            </a>
+
+            <nav class="nav-menu" id="nav-menu">
+                <ul>
+                    <li><a href="work.html" class="nav-link">Work</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="process.html" class="nav-link">Process</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-cta">
+                <a href="#contact" class="btn btn-outline btn-sm" id="nav-cta-btn">Book a Call</a>
+                <button class="hamburger" id="hamburger-menu" aria-label="Toggle menu" aria-expanded="false">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero-section" id="hero">
+            <div class="container">
+                <div class="hero-bento">
+
+                    <!-- Bento Card 1: Headline & Subtitle (Main Card) -->
+                    <div class="bento-card bento-hero-main fade-in-up">
+                        <div class="badge">Social & Creative Studio</div>
+                        <h1 class="hero-headline">We Build Brands <span class="highlight">People Notice.</span></h1>
+                        <p class="hero-subheading">Content creation, social media & digital growth for modern
+                            businesses.</p>
+                        <div class="hero-actions">
+                            <a href="#work" class="btn btn-primary" id="hero-btn-work">View Work</a>
+                            <a href="#contact" class="btn btn-secondary" id="hero-btn-contact">Book a Call</a>
+                        </div>
+                    </div>
+
+                    <!-- Bento Card 2: Interactive Dynamic Showcase -->
+                    <div class="bento-card bento-hero-preview fade-in-up" style="animation-delay: 0.1s;">
+                        <div class="preview-overlay">
+                            <span class="preview-tag">Featured Work</span>
+                            <h3 class="preview-title">Uruk Streetwear</h3>
+                        </div>
+                        <img src="assets/uruk.png" alt="Uruk Streetwear Campaign" class="bento-bg-img">
+                    </div>
+
+                    <!-- Bento Card 3: Key Statistic (Social Reach) -->
+                    <div class="bento-card bento-hero-stat-1 fade-in-up" style="animation-delay: 0.2s;">
+                        <span class="stat-number">5M+</span>
+                        <span class="stat-label">Organic Social Views</span>
+                        <div class="stat-growth">
+                            <svg class="trend-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2.5">
+                                <path d="M23 6L13.5 15.5L8.5 10.5L1 18M23 6H17M23 6V12" />
+                            </svg>
+                            <span>+142% avg growth</span>
+                        </div>
+                    </div>
+
+                    <!-- Bento Card 4: Quick Statement -->
+                    <div class="bento-card bento-hero-tagline fade-in-up" style="animation-delay: 0.3s;">
+                        <p class="tagline-text">We make social media your highest ROI sales channel.</p>
+                        <div class="green-glow-orb"></div>
+                    </div>
+
+                    <!-- Bento Card 5: Clients & Industries -->
+                    <div class="bento-card bento-hero-clients fade-in-up" style="animation-delay: 0.4s;">
+                        <span class="card-meta">Who We Serve</span>
+                        <div class="client-tags">
+                            <span class="client-tag">Real Estate</span>
+                            <span class="client-tag">Restaurants</span>
+                            <span class="client-tag">Fashion</span>
+                            <span class="client-tag">Jewellery</span>
+                            <span class="client-tag">Interior Designers</span>
+                            <span class="client-tag">Startups</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about-section" id="about">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">Who We Are</span>
+                    <h2 class="section-title">A Creative-First Growth Studio</h2>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-content fade-in">
+                        <p class="lead-text">SocialPepple is built for brands that refuse to blend in. We combine
+                            high-aesthetic content creation with data-driven social strategies to build premium,
+                            recognizable digital presences.</p>
+                        <p class="body-text">We believe social media shouldn't just be an afterthought. It is your
+                            brand's digital front door. Our team designs campaigns that hook attention, build
+                            credibility, and generate organic engagement—without the corporate agency fluff.</p>
+
+                        <div class="about-features">
+                            <div class="about-feat-item">
+                                <div class="feat-icon-container">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4>Creative-First Strategy</h4>
+                                    <p>We start with aesthetics. Outstanding visuals beat generic ads every time.</p>
+                                </div>
+                            </div>
+                            <div class="about-feat-item">
+                                <div class="feat-icon-container">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4>Affordable Premium Solutions</h4>
+                                    <p>High-end photography and campaigns tailored for growing businesses.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-card fade-in">
+                        <div class="about-statement">
+                            <span class="statement-accent">“</span>
+                            <h3>Visibility is the new currency. If your brand is invisible, it doesn't exist. We make
+                                sure you're seen by the right people.</h3>
+                            <div class="statement-author">
+                                <span class="author-name">SocialPepple Team</span>
+                                <span class="author-title">Creative Directors</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services-section" id="services">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-badge">Our Services</span>
+                    <h2 class="section-title">What We Do Best</h2>
+                    <p class="section-subtitle">We design custom growth engines centered around content and digital
+                        presence. No jargon, just results.</p>
+                </div>
+
+                <div class="services-bento">
+
+                    <!-- Content & Creative Box -->
+                    <div class="services-group-card creative-group fade-in-up">
+                        <div class="group-header">
+                            <div class="group-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path
+                                        d="M12 19l7-7 3 3-7 7-3-3zM18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5zM2 2l7.5 1.5M14 14l-4-4" />
+                                </svg>
+                            </div>
+                            <h3>Content & Creative</h3>
+                        </div>
+                        <p class="group-desc">Aesthetics that convert. We create content that captures attention in the
+                            first 2 seconds.</p>
+
+                        <div class="services-list">
+                            <div class="service-item">
+                                <h5>Content Creation</h5>
+                                <p>Custom graphic design, visual styling, and copyrighting tailored for your target
+                                    channels.</p>
+                            </div>
+                            <div class="service-item">
+                                <h5>Photoshoots</h5>
+                                <p>Premium product, lifestyle, and editorial photography in our dark-themed studio
+                                    setups.</p>
+                            </div>
+                            <div class="service-item">
+                                <h5>Reels & Video Editing</h5>
+                                <p>Short-form video assets, transition-heavy reels, and YouTube Shorts optimized for
+                                    virality.</p>
+                            </div>
+                            <div class="service-item">
+                                <h5>Branding</h5>
+                                <p>Identity creation, logos, curated color palettes, typography styling, and brand
+                                    guidelines.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Growth & Marketing Box -->
+                    <div class="services-group-card marketing-group fade-in-up" style="animation-delay: 0.1s;">
+                        <div class="group-header">
+                            <div class="group-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path
+                                        d="M18 3a3 3 0 0 0-3 3v12a3 3 0 0 0 3 3 3 3 0 0 0 3-3V6a3 3 0 0 0-3-3zM6 9a3 3 0 0 0-3 3v6a3 3 0 0 0 3 3 3 3 0 0 0 3-3v-6a3 3 0 0 0-3-3zM12 5a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3 3 3 0 0 0 3-3V8a3 3 0 0 0-3-3z" />
+                                </svg>
+                            </div>
+                            <h3>Growth & Marketing</h3>
+                        </div>
+                        <p class="group-desc">Data-backed strategies that turn views into customers and clicks into
+                            conversions.</p>
+
+                        <div class="services-list">
+                            <div class="service-item">
+                                <h5>Social Media Management</h5>
+                                <p>End-to-end management of Instagram, LinkedIn, and TikTok. Publishing, engagement, and
+                                    reporting.</p>
+                            </div>
+                            <div class="service-item">
+                                <h5>Meta & Google Ads</h5>
+                                <p>High-ROI paid campaigns. Hyper-targeted copy and visuals built to generate quality
+                                    leads.</p>
+                            </div>
+                            <div class="service-item">
+                                <h5>Search Engine Optimization</h5>
+                                <p>On-page and technical SEO mapping to rank your brand on terms that actually drive
+                                    revenue.</p>
+                            </div>
+                            <div class="service-item">
+                                <h5>Website Design</h5>
+                                <p>Custom portfolio, corporate, and landing pages with ultra-modern layout aesthetics
+                                    and optimized speed.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section class="portfolio-section" id="work">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">Selected Work</span>
+                    <h2 class="section-title">Brands We've Elevated</h2>
+                </div>
+
+                <div class="portfolio-grid">
+
+                    <!-- Project 1: Uruk -->
+                    <div class="project-card fade-in-up">
+                        <div class="project-img-container">
+                            <img src="assets/uruk.png" alt="Uruk Brand Design" class="project-img">
+                            <div class="project-hover-overlay">
+                                <span class="view-project-text">View Case Study</span>
+                            </div>
+                        </div>
+                        <div class="project-details">
+                            <span class="project-industry">Fast Fashion Brand</span>
+                            <h3 class="project-title">Uruk Streetwear</h3>
+                            <p class="project-desc">Complete social launch and premium content creation that drove 50k+
+                                organic views in the first 30 days.</p>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: Audiohive Ahmedabad -->
+                    <div class="project-card fade-in-up" style="animation-delay: 0.1s;">
+                        <div class="project-img-container">
+                            <img src="assets/audiohive.png" alt="Audiohive Ahmedabad branding" class="project-img">
+                            <div class="project-hover-overlay">
+                                <span class="view-project-text">View Case Study</span>
+                            </div>
+                        </div>
+                        <div class="project-details">
+                            <span class="project-industry">Audio & Recording Studio</span>
+                            <h3 class="project-title">Audiohive Ahmedabad</h3>
+                            <p class="project-desc">Aesthetic visual positioning, website design, and hyper-local SEO
+                                ranking them #1 for audio production.</p>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: Immiglobal -->
+                    <div class="project-card fade-in-up">
+                        <div class="project-img-container">
+                            <img src="assets/immiglobal.png" alt="Immiglobal Marketing Campaign" class="project-img">
+                            <div class="project-hover-overlay">
+                                <span class="view-project-text">View Case Study</span>
+                            </div>
+                        </div>
+                        <div class="project-details">
+                            <span class="project-industry">Immigration Consultancy</span>
+                            <h3 class="project-title">Immiglobal</h3>
+                            <p class="project-desc">Highly targeted Meta ads and conversion-optimized landings
+                                generating 500+ qualified monthly leads.</p>
+                        </div>
+                    </div>
+
+                    <!-- Project 4: Rey Trips -->
+                    <div class="project-card fade-in-up" style="animation-delay: 0.1s;">
+                        <div class="project-img-container">
+                            <img src="assets/reytrips.png" alt="Rey Trips Branding & Growth" class="project-img">
+                            <div class="project-hover-overlay">
+                                <span class="view-project-text">View Case Study</span>
+                            </div>
+                        </div>
+                        <div class="project-details">
+                            <span class="project-industry">Travel Agency</span>
+                            <h3 class="project-title">Rey Trips</h3>
+                            <p class="project-desc">Wanderlust-focused video shoots and Reels strategies driving a 250%
+                                increase in inquiries on WhatsApp.</p>
+                        </div>
+                    </div>
+
+                    <!-- Project 5: RRJ Infratech -->
+                    <div class="project-card fade-in-up grid-span-2">
+                        <div class="project-img-container">
+                            <img src="assets/rrj_infratech.png" alt="RRJ Infratech Luxury Presentation"
+                                class="project-img">
+                            <div class="project-hover-overlay">
+                                <span class="view-project-text">View Case Study</span>
+                            </div>
+                        </div>
+                        <div class="project-details">
+                            <div class="span-2-details">
+                                <div>
+                                    <span class="project-industry">Real Estate & Infrastructure</span>
+                                    <h3 class="project-title">RRJ Infratech</h3>
+                                </div>
+                                <p class="project-desc">High-aesthetic architectural design showcases, luxury
+                                    presentation decks, and premium buyer lead campaigns.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us Section -->
+        <section class="why-us-section" id="why-us">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-badge">Why Us</span>
+                    <h2 class="section-title">Engineered for Impact</h2>
+                    <p class="section-subtitle">We bridge the gap between creative artistry and business ROI.</p>
+                </div>
+
+                <div class="why-grid">
+
+                    <div class="why-card fade-in">
+                        <div class="why-num">01</div>
+                        <h4>Creative-First Strategy</h4>
+                        <p>In a world of boring templates, we make sure your content immediately grabs attention and
+                            feels uniquely premium.</p>
+                    </div>
+
+                    <div class="why-card fade-in">
+                        <div class="why-num">02</div>
+                        <h4>Modern Content Focus</h4>
+                        <p>We design for modern attention spans. Reels, short-form copy, and interactive media drive our
+                            layouts.</p>
+                    </div>
+
+                    <div class="why-card fade-in">
+                        <div class="why-num">03</div>
+                        <h4>Ultra-Fast Response</h4>
+                        <p>No account managers slowing communication. Work directly with the designers and marketers
+                            executing your vision.</p>
+                    </div>
+
+                    <div class="why-card fade-in">
+                        <div class="why-num">04</div>
+                        <h4>Business-Focused Output</h4>
+                        <p>Aesthetics are nothing without leads. Every post, ad, and design choice aims directly at
+                            growing your bottom line.</p>
+                    </div>
+
+                    <div class="why-card fade-in">
+                        <div class="why-num">05</div>
+                        <h4>Social-Media Native</h4>
+                        <p>We live on social. We know exactly what triggers algorithms, what trends work, and what looks
+                            cheap.</p>
+                    </div>
+
+                    <div class="why-card fade-in">
+                        <div class="why-num">06</div>
+                        <h4>Clean Brand Aesthetics</h4>
+                        <p>Minimal, clean typography and spacing. We ensure your brand looks high-end across every
+                            touchpoint.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Process Section -->
+        <section class="process-section" id="process">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">Our Method</span>
+                    <h2 class="section-title">The Path to Presence</h2>
+                </div>
+
+                <div class="process-timeline">
+
+                    <div class="process-step fade-in-up">
+                        <span class="step-number">01</span>
+                        <div class="step-dot"></div>
+                        <div class="step-content">
+                            <h4>Discover</h4>
+                            <p>We analyze your business, target industry, and competitors. We define your custom brand
+                                aesthetic and key goals.</p>
+                        </div>
+                    </div>
+
+                    <div class="process-step fade-in-up" style="animation-delay: 0.1s;">
+                        <span class="step-number">02</span>
+                        <div class="step-dot"></div>
+                        <div class="step-content">
+                            <h4>Strategy</h4>
+                            <p>We map out a comprehensive content pipeline, ad funnel, and custom aesthetic guidelines
+                                built for maximum conversion.</p>
+                        </div>
+                    </div>
+
+                    <div class="process-step fade-in-up" style="animation-delay: 0.2s;">
+                        <span class="step-number">03</span>
+                        <div class="step-dot"></div>
+                        <div class="step-content">
+                            <h4>Create</h4>
+                            <p>We shoot premium assets, build modern ad graphics, write compelling copy, and set up your
+                                high-converting website.</p>
+                        </div>
+                    </div>
+
+                    <div class="process-step fade-in-up" style="animation-delay: 0.3s;">
+                        <span class="step-number">04</span>
+                        <div class="step-dot"></div>
+                        <div class="step-content">
+                            <h4>Grow</h4>
+                            <p>We launch campaigns, review data weekly, optimize content engagement, and scale up your
+                                overall online presence.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Instagram Section -->
+        <section class="instagram-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-badge">Inside the Studio</span>
+                    <h2 class="section-title">Follow Our Journey</h2>
+                    <p class="section-subtitle">We share social strategies, design insights, and studio updates daily on
+                        <a href="https://instagram.com/socialpepple" target="_blank" rel="noopener noreferrer"
+                            class="green-link">@SocialPepple</a>
+                    </p>
+                </div>
+
+                <div class="instagram-grid">
+                    <a href="https://instagram.com/socialpepple" target="_blank" rel="noopener noreferrer"
+                        class="insta-tile fade-in">
+                        <img src="assets/insta_1.png" alt="Instagram Post 1" class="insta-img">
+                        <div class="insta-overlay">
+                            <svg class="insta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37zM17.5 6.5h.01" />
+                            </svg>
+                        </div>
+                    </a>
+                    <a href="https://instagram.com/socialpepple" target="_blank" rel="noopener noreferrer"
+                        class="insta-tile fade-in" style="animation-delay: 0.1s;">
+                        <img src="assets/insta_2.png" alt="Instagram Post 2" class="insta-img">
+                        <div class="insta-overlay">
+                            <svg class="insta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37zM17.5 6.5h.01" />
+                            </svg>
+                        </div>
+                    </a>
+                    <a href="https://instagram.com/socialpepple" target="_blank" rel="noopener noreferrer"
+                        class="insta-tile fade-in" style="animation-delay: 0.2s;">
+                        <img src="assets/insta_3.png" alt="Instagram Post 3" class="insta-img">
+                        <div class="insta-overlay">
+                            <svg class="insta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37zM17.5 6.5h.01" />
+                            </svg>
+                        </div>
+                    </a>
+                    <a href="https://instagram.com/socialpepple" target="_blank" rel="noopener noreferrer"
+                        class="insta-tile fade-in" style="animation-delay: 0.3s;">
+                        <img src="assets/insta_4.png" alt="Instagram Post 4" class="insta-img">
+                        <div class="insta-overlay">
+                            <svg class="insta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37zM17.5 6.5h.01" />
+                            </svg>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section" id="contact">
+            <div class="container">
+                <div class="contact-grid">
+
+                    <!-- Contact Intro info -->
+                    <div class="contact-info fade-in-up">
+                        <span class="section-badge">Get In Touch</span>
+                        <h2 class="contact-headline">Let’s Build Something <span class="highlight">People
+                                Remember.</span></h2>
+                        <p class="contact-sub">Have a project in mind? Looking to scale your social footprint or run
+                            high-performing ads? Fill out the form or reach out directly.</p>
+
+                        <div class="contact-channels">
+                            <!-- WhatsApp CTA -->
+                            <a href="https://wa.me/919999999999?text=Hi%20SocialPepple!%20I'd%20love%20to%20know%20more%20about%20your%20creative%20and%20marketing%20services."
+                                target="_blank" rel="noopener noreferrer" class="contact-card whatsapp-card"
+                                id="whatsapp-link">
+                                <div class="card-icon whatsapp-icon">
+                                    <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28">
+                                        <path
+                                            d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.73-1.455L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.859-4.417 9.863-9.864.002-2.639-1.017-5.12-2.872-6.98C16.597 1.89 14.12 .87 11.514.87c-5.44 0-9.863 4.42-9.866 9.869-.001 1.716.463 3.39 1.34 4.875L1.972 20.35l5.067-1.332-1.392.136zm10.844-7.405c-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.521.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.521-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.568-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414-.074-.124-.272-.198-.57-.347z" />
+                                    </svg>
+                                </div>
+                                <div class="card-details">
+                                    <h4>Direct WhatsApp Inquiries</h4>
+                                    <p>Fast responses, direct consulting hook. Start chat instantly.</p>
+                                </div>
+                            </a>
+
+                            <!-- Instagram Link -->
+                            <a href="https://instagram.com/socialpepple" target="_blank" rel="noopener noreferrer"
+                                class="contact-card insta-card">
+                                <div class="card-icon insta-icon-bg">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                        width="28" height="28">
+                                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37zM17.5 6.5h.01" />
+                                    </svg>
+                                </div>
+                                <div class="card-details">
+                                    <h4>DM Us on Instagram</h4>
+                                    <p>Check out our active story updates and shoot behind-the-scenes.</p>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form + Calendly Bento Box -->
+                    <div class="contact-forms-container">
+
+                        <!-- Form Card -->
+                        <div class="bento-card form-card fade-in-up">
+                            <h3 class="card-title">Drop us a line</h3>
+                            <form id="contact-form" class="custom-form">
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="name">Your Name</label>
+                                        <input type="text" id="name" name="name" required placeholder="John Doe">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="email">Email Address</label>
+                                        <input type="email" id="email" name="email" required
+                                            placeholder="john@brand.com">
+                                    </div>
+                                </div>
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="brand-name">Brand / Company Name</label>
+                                        <input type="text" id="brand-name" name="brand-name"
+                                            placeholder="e.g. Uruk Clothing">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="service">Service Needed</label>
+                                        <select id="service" name="service">
+                                            <option value="social-media">Social Media Management</option>
+                                            <option value="content-creation">Content Creation & Shoot</option>
+                                            <option value="paid-ads">Meta & Google Ads</option>
+                                            <option value="web-design">Website Design</option>
+                                            <option value="seo">SEO Optimization</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="message">Your Message</label>
+                                    <textarea id="message" name="message" rows="4" required
+                                        placeholder="Tell us briefly about your brand and what you want to achieve..."></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary btn-block" id="form-submit-btn">Send
+                                    Message</button>
+                            </form>
+                        </div>
+
+                        <!-- Calendly Placeholder Card -->
+                        <div class="bento-card calendly-card fade-in-up" style="animation-delay: 0.1s;">
+                            <div class="calendly-header">
+                                <div class="header-details">
+                                    <span class="calendly-badge">Discovery Call</span>
+                                    <h4>Book a 15-Min Discovery Session</h4>
+                                    <p>Select a slot to speak with our creative lead directly.</p>
+                                </div>
+                            </div>
+
+                            <!-- Interactive Calendly Widget Mock -->
+                            <div class="calendly-widget-mock" id="calendly-widget">
+                                <div class="widget-calendar-days">
+                                    <div class="calendar-month-nav">
+                                        <span class="month-name">June 2026</span>
+                                    </div>
+                                    <div class="calendar-grid">
+                                        <!-- Weekday labels -->
+                                        <span class="day-label">M</span><span class="day-label">T</span><span
+                                            class="day-label">W</span><span class="day-label">T</span><span
+                                            class="day-label">F</span><span class="day-label">S</span><span
+                                            class="day-label">S</span>
+
+                                        <!-- Mock Days -->
+                                        <span class="day day-past">1</span>
+                                        <span class="day day-past">2</span>
+                                        <span class="day day-active" data-day="3">3</span>
+                                        <span class="day day-active" data-day="4">4</span>
+                                        <span class="day day-active" data-day="5">5</span>
+                                        <span class="day day-disabled">6</span>
+                                        <span class="day day-disabled">7</span>
+                                        <span class="day day-active" data-day="8">8</span>
+                                        <span class="day day-active" data-day="9">9</span>
+                                        <span class="day day-active" data-day="10">10</span>
+                                        <span class="day day-active" data-day="11">11</span>
+                                        <span class="day day-active" data-day="12">12</span>
+                                        <span class="day day-disabled">13</span>
+                                        <span class="day day-disabled">14</span>
+                                    </div>
+                                </div>
+                                <div class="widget-time-slots" id="time-slots-container">
+                                    <p class="slots-info">Select a date to view available time slots.</p>
+                                    <div class="slots-grid hidden" id="slots-grid">
+                                        <button type="button" class="time-slot" data-time="10:00 AM">10:00 AM</button>
+                                        <button type="button" class="time-slot" data-time="11:30 AM">11:30 AM</button>
+                                        <button type="button" class="time-slot" data-time="02:00 PM">02:00 PM</button>
+                                        <button type="button" class="time-slot" data-time="04:30 PM">04:30 PM</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <button class="btn btn-outline btn-block" id="calendly-cta-btn">Confirm Slot</button>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="footer-section">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="index.html" class="logo footer-logo">SocialPepple<span class="dot">.</span></a>
+                <p class="footer-tagline">Visibility, aesthetics, and digital growth. We build brands people notice.</p>
+                <div class="footer-socials">
+                    <a href="https://instagram.com/socialpepple" target="_blank" rel="noopener noreferrer"
+                        aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37zM17.5 6.5h.01" />
+                        </svg>
+                    </a>
+                    <a href="https://wa.me/919999999999" target="_blank" rel="noopener noreferrer"
+                        aria-label="WhatsApp">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path
+                                d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                        </svg>
+                    </a>
+                    <a href="https://linkedin.com/company/socialpepple" target="_blank" rel="noopener noreferrer"
+                        aria-label="LinkedIn">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                            <rect x="2" y="9" width="4" height="12" />
+                            <circle cx="4" cy="4" r="2" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-links-grid">
+                <div class="footer-link-group">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="work.html">Our Work</a></li>
+                        <li><a href="about.html">About Agency</a></li>
+                        <li><a href="services.html">Our Services</a></li>
+                        <li><a href="process.html">Our Process</a></li>
+                    </ul>
+                </div>
+                <div class="footer-link-group">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html">Social Media Management</a></li>
+                        <li><a href="services.html">Content Creation & Reels</a></li>
+                        <li><a href="services.html">Photoshoots</a></li>
+                        <li><a href="services.html">Paid Advertising</a></li>
+                    </ul>
+                </div>
+                <div class="footer-link-group">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><span class="footer-text">hello@socialpepple.com</span></li>
+                        <li><span class="footer-text">+91 99999 99999</span></li>
+                        <li><span class="footer-text">Ahmedabad, Gujarat, India</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom container">
+            <p class="copyright">&copy; 2026 SocialPepple. All rights reserved. Made for high-growth brands.</p>
+            <div class="footer-legal">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom Script -->
+    <script src="app.js"></script>
+</body>
+
+</html>
